@@ -3,6 +3,17 @@
 version = 4
 
 [[package]]
+name = "accent"
+version = "0.1.0"
+dependencies = [
+ "cmf-look",
+ "cmf-wp2-app 0.1.0",
+ "cmf-wp2-ui",
+ "companion-rpc",
+ "wp2-core",
+]
+
+[[package]]
 name = "aead"
 version = "0.5.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -201,6 +212,7 @@ name = "cmf-look"
 version = "0.1.0"
 dependencies = [
  "cmf-wp2-app 0.1.0",
+ "cmf-wp2-ui",
 ]
 
 [[package]]
@@ -317,6 +329,16 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "bd2735a791158376708f9347fe8faba9667589d82427ef3aed6794a8981de3d9"
 dependencies = [
  "generic-array",
+]
+
+[[package]]
+name = "dictate"
+version = "0.1.0"
+dependencies = [
+ "cmf-look",
+ "cmf-wp2-app 0.1.0",
+ "companion-rpc",
+ "wp2-core",
 ]
 
 [[package]]
@@ -511,6 +533,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "home-assistant"
+version = "0.1.0"
+dependencies = [
+ "cmf-look",
+ "cmf-wp2-app 0.1.0",
+ "cmf-wp2-ui",
+ "companion-rpc",
+ "wp2-core",
+]
+
+[[package]]
 name = "horizon"
 version = "0.1.0"
 dependencies = [
@@ -569,6 +602,14 @@ checksum = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
 
 [[package]]
 name = "lights-out"
+version = "0.1.0"
+dependencies = [
+ "cmf-wp2-app 0.1.0",
+ "cmf-wp2-ui",
+]
+
+[[package]]
+name = "magic-8-ball"
 version = "0.1.0"
 dependencies = [
  "cmf-wp2-app 0.1.0",
@@ -665,6 +706,22 @@ dependencies = [
 ]
 
 [[package]]
+name = "pixel-pet"
+version = "0.1.0"
+dependencies = [
+ "cmf-wp2-app 0.1.0",
+ "cmf-wp2-ui",
+]
+
+[[package]]
+name = "pong"
+version = "0.1.0"
+dependencies = [
+ "cmf-wp2-app 0.1.0",
+ "cmf-wp2-ui",
+]
+
+[[package]]
 name = "prayer-times"
 version = "0.1.0"
 dependencies = [
@@ -727,6 +784,14 @@ dependencies = [
 
 [[package]]
 name = "reps"
+version = "0.1.0"
+dependencies = [
+ "cmf-wp2-app 0.1.0",
+ "cmf-wp2-ui",
+]
+
+[[package]]
+name = "ring-breaker"
 version = "0.1.0"
 dependencies = [
  "cmf-wp2-app 0.1.0",
@@ -982,6 +1047,7 @@ dependencies = [
 name = "wallet"
 version = "0.1.0"
 dependencies = [
+ "cmf-look",
  "cmf-wp2-app 0.1.0",
  "cmf-wp2-ui",
  "companion-rpc",
@@ -1015,6 +1081,15 @@ version = "0.1.0"
 dependencies = [
  "cmf-wp2-app 0.1.0",
  "cmf-wp2-ui",
+]
+
+[[package]]
+name = "watch-replies-x"
+version = "0.1.0"
+dependencies = [
+ "cmf-look",
+ "cmf-wp2-app 0.1.0",
+ "wp2-core",
 ]
 
 [[package]]
